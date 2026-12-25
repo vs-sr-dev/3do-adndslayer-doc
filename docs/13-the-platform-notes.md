@@ -11,8 +11,8 @@ discs when this session opened it. Its opening rule is aimed squarely at a sessi
 > **A mark is never promoted because nothing contradicted it.** With three discs
 > that temptation is at its worst: every line a disc did not touch looks
 > confirmed twice over. It is not. **The third disc broke six claims that were
-> marked `[2 of 2]`**, and every one of the six had gone uncontradicted for
-> fourteen months.
+> marked `[2 of 2]`**, and every one of the six had gone uncontradicted
+> until then.
 
 Its reconciliation before this disc: `[3 of 3]` 12, `[2 of 3]` 2, `[1 of 3]` 11,
 `[2 of 2]` 41, `[1 of 2]` 10, `[1 of 1]` 14, `[corrected]` 18, `[deleted]` 3,

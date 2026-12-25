@@ -53,7 +53,7 @@ directory**. [06](06-the-container.md).
 
 **B.5 — the label's two lengths were not an open question.** The brief presented
 `132` against `128` as an unreconciled contradiction printed by one tool. The
-third disc's repository scored the reconciliation at 1.0 fourteen months ago and
+third disc's repository had already scored the reconciliation at 1.0 and
 the platform notes carry it as `[2 of 2]`. [03](03-the-file-system-a-fourth-time.md).
 
 ## The pre-briefing's
